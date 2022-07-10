@@ -9,7 +9,7 @@ Simple SSL is a lightweight library to easily create SSLContext instances from K
 <details>
 <summary><b>Answer</b></summary>
 
-The library was built using Java 16x on Temurin OpenJDK (was AdoptOpenJDK) in Netbeans 12x using Maven 3.8.1.
+The library was built using Java 17x on Temurin OpenJDK (was AdoptOpenJDK) in Netbeans 13x using Maven 3.8.1.
 </details>
 
 #### Why are the integration tests not reflected in SonarCloud?
